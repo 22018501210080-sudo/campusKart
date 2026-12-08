@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>campusKart</title>
+</head>
+<body>
+<h1>campusKart Food Menu</h1>
+<ul>
+<li>Sendwich - Rs 100.00</li>
+<li>Tea - Rs 70.00</li>
+<li>Samosa - Rs 50.00</li>
+</ul>
+</body>
+</html>
